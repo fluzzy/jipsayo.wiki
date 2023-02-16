@@ -1,1 +1,2 @@
-Welcome to the jipsayo wiki!
+
+## 개발을 진행하며 생긴 이슈
